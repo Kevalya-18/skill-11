@@ -11,3 +11,38 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* ✅ ADD BELOW THIS */
+
+h1 {
+  color: darkblue;
+}
+
+h2 {
+  color: darkgreen;
+}
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: red;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+div {
+  margin-bottom: 10px;
+}
